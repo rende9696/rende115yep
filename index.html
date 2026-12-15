@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>115尾牙｜仁德工程 歲末尾牙餐敘</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="仁德工程 115年度 歲末尾牙餐敘">
+<meta property="og:description" content="2027/1/13（三）17:30 入席｜彭園會館新店館 國際宴會A廳｜線上回覆出席">
+<style>
+html,body{margin:0;height:100%;background:radial-gradient(ellipse at 50% 0%,#b8322a,#8f1d1d 45%,#5e0f12);color:#f1d79a;font-family:'Noto Serif TC','Microsoft JhengHei',serif}
+#ld{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:20px;box-sizing:border-box}
+.fu{width:56px;height:56px;background:#d6a84c;color:#5e0f12;display:flex;align-items:center;justify-content:center;transform:rotate(45deg);border-radius:6px;font-size:30px;font-weight:900;animation:p 1.2s ease-in-out infinite}
+.fu span{transform:rotate(-45deg)}
+@keyframes p{50%{transform:rotate(45deg) scale(1.12)}}
+#ld a{color:#fff}
+</style>
+</head>
+<body>
+<div id="ld"><div class="fu"><span>福</span></div><div>載入中…</div></div>
+<script>
+(function(){
+  var API='https://script.google.com/macros/s/AKfycbx9AEWs8jSch4KzzE5hqhAwEcK4c1I_b9fDOGlMZQSvknVB3iBkDzI-zWN3gvrOZxT_/exec';
+  function fail(msg){document.getElementById('ld').innerHTML='<div>網頁載入失敗</div><div style="font-size:13px;opacity:.8">'+msg+'</div><a href="javascript:location.reload()">重新整理</a>';}
+  fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({fn:'getPage',args:['index']}),redirect:'follow',credentials:'omit'})
+    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+    .then(function(j){if(!j.ok)throw new Error(j.error);document.open();document.write(j.data);document.close();})
+    .catch(function(e){fail(e.message);});
+})();
+</script>
+</body>
+</html>
